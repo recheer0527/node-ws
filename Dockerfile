@@ -8,7 +8,7 @@ EXPOSE 3000
 
 RUN apk update && apk add --no-cache bash openssl curl &&\
     chmod +x index.js &&\
-    npm install -g npm@12.2.3 &&\
+    npm install -g npm@11 &&\
     npm install
 
 CMD ["node", "index.js"]
